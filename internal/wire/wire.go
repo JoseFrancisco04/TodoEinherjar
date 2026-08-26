@@ -3,7 +3,7 @@ package wire
 import (
 	"net/http"
 	"strings"
-	"todo-api/internal/config"
+	"github.com/JoseFrancisco04/internal/config"
 	"github.com/google/uuid"
 
 	"code.nochebuena.dev/einherjar/core/launcher"

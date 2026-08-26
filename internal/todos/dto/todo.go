@@ -2,7 +2,8 @@ package dto
 
 import (
 	"time"
-	"todo-api/internal/model"
+
+	"github.com/JoseFrancisco04/internal/todos/model"
 )
 
 type CreateTodo struct {
@@ -10,7 +11,7 @@ type CreateTodo struct {
 	Content string `json:"content" validate:"required"`
 }
 
-func (r CreateTodo) ToModel() model.Todo {
+func (r CreateTodo) ToModel() model.Todo{
 	return model.Todo{
 		Title:   r.Title,
 		Content: r.Content,

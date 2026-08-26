@@ -1,6 +1,6 @@
 package dto
 
-import "todo-api/internal/model"
+import "github.com/JoseFrancisco04/internal/auth/model"
 
 //Creación de formulario que se deben de mandar y como se deben responder
 

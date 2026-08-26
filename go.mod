@@ -1,4 +1,4 @@
-module todo-api
+module github.com/JoseFrancisco04
 
 go 1.26.5
 

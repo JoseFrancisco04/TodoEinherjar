@@ -2,9 +2,9 @@ package repository
 
 import (
 	"context"
-	"todo-api/internal/model"
 
 	postgres "code.nochebuena.dev/einherjar/db-postgres"
+	"github.com/JoseFrancisco04/internal/auth/model"
 )
 
 // El contrato

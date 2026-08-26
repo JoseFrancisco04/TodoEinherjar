@@ -6,7 +6,7 @@ import (
 
 	_ "github.com/joho/godotenv/autoload"
 
-	"todo-api/internal/wire"
+	"github.com/JoseFrancisco04/internal/wire"
 )
 
 func main() {

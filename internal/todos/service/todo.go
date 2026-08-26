@@ -4,14 +4,16 @@ import (
 	"context"
 	"strings"
 	"time"
-	"todo-api/internal/model"
-	"todo-api/internal/repository"
-	"todo-api/internal/util"
 
 	"code.nochebuena.dev/einherjar/contracts/logging"
 	"code.nochebuena.dev/einherjar/contracts/security"
 	"code.nochebuena.dev/einherjar/core/xerrors"
 	postgres "code.nochebuena.dev/einherjar/db-postgres"
+
+	
+	"github.com/JoseFrancisco04/internal/todos/model"
+	"github.com/JoseFrancisco04/internal/todos/repository"
+	"github.com/JoseFrancisco04/internal/util"
 )
 
 type Todo interface {

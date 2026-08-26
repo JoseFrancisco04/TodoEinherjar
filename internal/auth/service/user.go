@@ -3,15 +3,15 @@ package service
 import (
 	"context"
 	"time"
-	"todo-api/internal/model"
-	"todo-api/internal/repository"
-	"todo-api/internal/util"
 
 	authjwt "code.nochebuena.dev/einherjar/auth-jwt"
 	"code.nochebuena.dev/einherjar/auth/authmw"
 	"code.nochebuena.dev/einherjar/contracts/logging"
 	"code.nochebuena.dev/einherjar/contracts/security"
 	"code.nochebuena.dev/einherjar/core/xerrors"
+	"github.com/JoseFrancisco04/internal/auth/model"
+	"github.com/JoseFrancisco04/internal/auth/repository"
+	"github.com/JoseFrancisco04/internal/util"
 )
 
 //El contrato

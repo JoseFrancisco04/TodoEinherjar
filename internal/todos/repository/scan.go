@@ -1,9 +1,8 @@
 package repository
 
 import (
-	"todo-api/internal/model"
-
 	"code.nochebuena.dev/einherjar/core/xerrors"
+	"github.com/JoseFrancisco04/internal/todos/model"
 	"github.com/jackc/pgx/v5/pgconn"
 )
 
@@ -30,12 +29,3 @@ func requireOneRow(pgc pgconn.CommandTag, id string) error{
 	return nil
 }
 
-//Esanear usuario
-func scanUser(s scanner)(model.User, error){
-	var u model.User
-
-	if err := s.Scan(&u.ID, &u.Email, &u.PasswordHash, &u.Name); err != nil{
-		return model.User{},  err
-	}
-	return u, nil
-}

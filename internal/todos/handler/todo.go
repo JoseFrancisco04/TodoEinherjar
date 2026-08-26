@@ -4,9 +4,9 @@ import (
 	"context"
 	"encoding/json"
 	"net/http"
-	"todo-api/internal/dto"
-	"todo-api/internal/service"
 
+	"github.com/JoseFrancisco04/internal/todos/dto"
+	"github.com/JoseFrancisco04/internal/todos/service"
 	"github.com/go-chi/chi/v5"
 
 	"code.nochebuena.dev/einherjar/contracts/logging"

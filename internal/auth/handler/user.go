@@ -3,13 +3,13 @@ package handler
 import (
 	"context"
 	"net/http"
-	"todo-api/internal/dto"
-	"todo-api/internal/service"
 
 	authjwt "code.nochebuena.dev/einherjar/auth-jwt"
 	"code.nochebuena.dev/einherjar/contracts/logging"
 	"code.nochebuena.dev/einherjar/core/valid"
 	"code.nochebuena.dev/einherjar/web/httputil"
+	"github.com/JoseFrancisco04/internal/auth/dto"
+	"github.com/JoseFrancisco04/internal/auth/service"
 )
 
 // El contrato
